@@ -1,0 +1,3 @@
+azure-functions
+azure-ai-formrecognizer
+azure-storage-blob
